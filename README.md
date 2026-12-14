@@ -1,5 +1,4 @@
 
-
 # Three.js Coverflow Example
 
 This project demonstrates a Cover Flow effect implemented using Three.js. It displays album covers fetched from a local `albums.json` file in a 3D carousel interface.
